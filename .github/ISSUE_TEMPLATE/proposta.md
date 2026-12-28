@@ -18,5 +18,5 @@ Se pertinenti, collegamenti ufficiali / Official links if applicable
 ## Disponibilità / Availability
 Facoltativa; non inserire dati personali / Optional; no personal data
 
-Non pubblicare documenti, codici fiscali, ISEE, credenziali o dati personali. Non inviare codice prima dell'approvazione della licenza.
-Do not post sensitive data or submit code before licensing approval.
+Non pubblicare documenti, codici fiscali, ISEE, credenziali o dati personali. Per proposte di codice seguire CONTRIBUTING.md e LICENSING.md.
+Do not post sensitive data. For code proposals, follow CONTRIBUTING.md and LICENSING.md.
