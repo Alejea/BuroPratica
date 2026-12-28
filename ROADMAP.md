@@ -1,7 +1,8 @@
 # Roadmap / Development plan
 
 ## 0 — Fondazione
-- Concordare licenza, governance e condizioni dei contributi.
+- Licenze adottate: AGPL-3.0-only (codice), CC BY 4.0 (guide originali).
+- Concordare governance e condizioni di integrazione dei contributi.
 - Identificare fonti ufficiali e revisori.
 - Definire accessibilità, privacy e gestione delle correzioni.
 
@@ -20,4 +21,4 @@
 - Valutazione di notifiche e strumenti personalizzati nel rispetto della privacy.
 - Discussione pubblica su donazioni, finanziamenti e sostenibilità.
 
-English: establish governance and licensing, build a mobile-first prototype, introduce verified source monitoring, then expand coverage. No release dates or funding commitments yet.
+English: licenses adopted; establish governance, build a mobile-first prototype, introduce verified source monitoring, then expand coverage. No release dates or funding commitments yet.
