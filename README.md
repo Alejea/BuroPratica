@@ -4,6 +4,8 @@
 
 Progetto civico indipendente in fase di ideazione e sviluppo, promosso da @Alejea. Vogliamo costruire uno sportello digitale accessibile, con guide pratiche, percorsi interattivi e informazioni verificabili sui servizi pubblici italiani.
 
+**[Prova la demo online / Try the live demo](https://buropratica.steepbrine256.chatgpt.site)** — prototipo 0.1, contenuti orientativi in attesa di revisione.
+
 ## Chi sono e come nasce il progetto
 
 BuroPratica nasce da una mia idea. Mi chiamo Alessandro (@Alejea): non sono un programmatore e non ho competenze di sviluppo software. Per trasformare questa intuizione in un progetto concreto mi sto facendo aiutare da ChatGPT, anche per il codice del primo prototipo. Non pretendo che le scelte tecniche siano definitive: sono benvenuti correzioni, idee, suggerimenti, revisioni e contributi tecnici secondo le condizioni di licenza. Vorrei costruire BuroPratica insieme a chi condivide questo obiettivo.
