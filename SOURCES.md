@@ -21,3 +21,6 @@ Le checklist sono redazionali: non costituiscono una procedura ufficiale esausti
 Schema futuro: id, titolo, territorio, urlFonte, dataFonte, dataConsultazione, validoDa, validoFino, stato, revisore, versione, passaggi e note. I controlli automatici producono avvisi, non aggiornamenti pubblici.
 
 English: cite primary official sources, record scope and dates, require independent human review and test eligibility rules before publication. No automated publishing and no personal data.
+
+## Licenza del testo editoriale
+Le guide e checklist originali sono CC BY 4.0; i documenti istituzionali collegati non sono rilicenziati. Vedi [LICENSING.md](LICENSING.md).
